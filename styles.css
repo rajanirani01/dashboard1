@@ -1,0 +1,325 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background-color: #f5f5f5;
+}
+
+.dashboard {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+/* Enhanced styles for improved design */
+
+/* Sidebar */
+.sidebar {
+    background: linear-gradient(180deg, #2c3e50, #34495e);
+    color: #ecf0f1;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.sidebar .menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar .menu ul li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    margin: 10px 0;
+    background-color: transparent;
+    border-radius: 10px;
+    transition: background-color 0.3s, transform 0.3s;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.sidebar .menu ul li i {
+    font-size: 18px;
+}
+
+.sidebar .menu ul li:hover {
+    background-color: #1abc9c;
+    transform: scale(1.1);
+    color: white;
+}
+
+.sidebar .friends h3 {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.sidebar .friends ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar .friends ul li {
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.sidebar .settings button {
+    background-color: #1abc9c;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 15px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.sidebar .settings button:hover {
+    background-color: #16a085;
+    transform: scale(1.1);
+}
+
+/* Main Content */
+.main-content {
+    background: #f9fafb;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header input {
+    width: 60%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    border-radius: 20px;
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+.header .user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header .user-profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    border: 2px solid #6c63ff;
+}
+
+.banner {
+    background: linear-gradient(135deg, #6c63ff, #8e44ad);
+    color: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+.banner h1 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.banner button {
+    background-color: #1abc9c;
+    color: white;
+    padding: 18px 35px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.banner button:hover {
+    background-color: #16a085;
+    transform: scale(1.15);
+}
+
+.course-progress {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.course-progress .course {
+    background-color: #f0f0f0;
+    color: #2c3e50;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    transition: transform 0.3s, background-color 0.3s;
+    border: 1px solid #bdc3c7;
+}
+
+.course-progress .course:hover {
+    transform: scale(1.1);
+    background-color: #dcdde1;
+}
+
+.continue-watching {
+    margin-bottom: 20px;
+}
+
+.continue-watching h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.continue-watching .course-cards {
+    display: flex;
+    gap: 20px;
+}
+
+.continue-watching .card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #bdc3c7;
+    border-radius: 10px;
+}
+
+.continue-watching .card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.continue-watching .card img {
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.your-lesson h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.your-lesson table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.your-lesson table th, .your-lesson table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.your-lesson table th {
+    background-color: #f0f0f0;
+    font-size: 14px;
+    font-weight: bold;
+    background-color: #ecf0f1;
+}
+
+.your-lesson table td {
+    font-size: 14px;
+}
+
+/* Right Sidebar */
+.right-sidebar {
+    background: #ffffff;
+    border-left: 3px solid #dcdde1;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.statistics {
+    margin-bottom: 20px;
+}
+
+.statistics .progress-circle {
+    background: conic-gradient(#6c63ff 0% 32%, #bdc3c7 32% 100%);
+    color: #2c3e50;
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.statistics .chart .bar {
+    background-color: #1abc9c;
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    border-radius: 6px 6px 0 0;
+    transition: transform 0.3s;
+}
+
+.statistics .chart .bar:hover {
+    transform: scale(1.15);
+}
+
+.mentors ul {
+    list-style: none;
+    padding: 0;
+}
+
+.mentors ul li {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.mentors ul li img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 3px solid #6c63ff;
+}
+
+.mentors ul li button {
+    background-color: #1abc9c;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.mentors ul li button:hover {
+    background-color: #16a085;
+    transform: scale(1.15);
+}
