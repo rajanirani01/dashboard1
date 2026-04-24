@@ -3,146 +3,293 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard</title>
+    <title>Coursue Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="dashboard">
-        <!-- Sidebar -->
+    <div class="app-shell">
         <aside class="sidebar">
-            <div class="logo">Coursue</div>
-            <nav class="menu">
-                <ul>
-                    <li><i class="icon-dashboard"></i> Dashboard</li>
-                    <li><i class="icon-inbox"></i> Inbox</li>
-                    <li><i class="icon-lesson"></i> Lesson</li>
-                    <li><i class="icon-task"></i> Task</li>
-                    <li><i class="icon-group"></i> Group</li>
-                </ul>
-            </nav>
-            <div class="friends">
-                <h3>Friends</h3>
-                <ul>
-                    <li><i class="icon-friend"></i> Bagas Maphie</li>
-                    <li><i class="icon-friend"></i> Sir Dandy</li>
-                    <li><i class="icon-friend"></i> Jhon Tosan</li>
-                </ul>
+            <div class="brand">
+                <div class="brand-mark">⭓</div>
+                <div>
+                    <p class="brand-label">Coursue</p>
+                </div>
             </div>
-            <div class="settings">
-                <button><i class="icon-settings"></i> Setting</button>
-                <button><i class="icon-logout"></i> Logout</button>
+
+            <div class="menu-section">
+                <p class="section-title">Overview</p>
+                <nav class="nav-list">
+                    <a class="nav-item active" href="#">
+                        <span class="nav-icon">⌂</span>
+                        <span>Dashboard</span>
+                    </a>
+                    <a class="nav-item" href="#">
+                        <span class="nav-icon">✉</span>
+                        <span>Inbox</span>
+                    </a>
+                    <a class="nav-item" href="#">
+                        <span class="nav-icon">📘</span>
+                        <span>Lesson</span>
+                    </a>
+                    <a class="nav-item" href="#">
+                        <span class="nav-icon">🗂</span>
+                        <span>Task</span>
+                    </a>
+                    <a class="nav-item" href="#">
+                        <span class="nav-icon">👥</span>
+                        <span>Group</span>
+                    </a>
+                </nav>
+            </div>
+
+            <div class="friends-section">
+                <p class="section-title">Friends</p>
+                <div class="friend-item">
+                    <span class="friend-avatar">BM</span>
+                    <div>
+                        <p class="friend-name">Bagas Maphie</p>
+                        <p class="friend-role">Friend</p>
+                    </div>
+                </div>
+                <div class="friend-item">
+                    <span class="friend-avatar">SD</span>
+                    <div>
+                        <p class="friend-name">Sir Dandy</p>
+                        <p class="friend-role">Old Friend</p>
+                    </div>
+                </div>
+                <div class="friend-item">
+                    <span class="friend-avatar">JT</span>
+                    <div>
+                        <p class="friend-name">Jhon Tosan</p>
+                        <p class="friend-role">Friend</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-actions">
+                <button class="sidebar-button">Setting</button>
+                <button class="sidebar-button danger">Logout</button>
             </div>
         </aside>
 
-        <!-- Main Content -->
-        <main class="main-content">
-            <header class="header">
-                <input type="text" placeholder="Search your course...">
-                <div class="user-profile">
-                    <img src="profile-pic.jpg" alt="User Profile">
-                    <span>Jason Ranti</span>
+        <main class="main-panel">
+            <header class="topbar">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search your course...">
+                </div>
+                <div class="topbar-actions">
+                    <button class="icon-button">✉</button>
+                    <button class="icon-button">🔔</button>
+                    <div class="profile-chip">
+                        <span class="profile-avatar">JR</span>
+                        <span>Jason Ranti</span>
+                    </div>
                 </div>
             </header>
 
-            <section class="banner">
-                <h1>Sharpen Your Skills with Professional Online Courses</h1>
-                <button>Join Now</button>
+            <section class="hero-card">
+                <div class="hero-copy">
+                    <span class="hero-tag">ONLINE COURSE</span>
+                    <h1>Sharpen Your Skills with Professional Online Courses</h1>
+                    <button class="primary-button">
+                        Join Now
+                        <span class="button-arrow">→</span>
+                    </button>
+                </div>
+                <div class="hero-decoration">
+                    <div class="star star-one"></div>
+                    <div class="star star-two"></div>
+                    <div class="hero-glow"></div>
+                </div>
             </section>
 
-            <section class="course-progress">
-                <div class="course">
-                    <i class="icon-uiux"></i>
-                    <p>2/8 watched</p>
-                    <p>UI/UX Design</p>
-                </div>
-                <div class="course">
-                    <i class="icon-branding"></i>
-                    <p>3/8 watched</p>
-                    <p>Branding</p>
-                </div>
-                <div class="course">
-                    <i class="icon-frontend"></i>
-                    <p>6/12 watched</p>
-                    <p>Front End</p>
-                </div>
+            <section class="progress-pills">
+                <article class="pill-card pill-purple">
+                    <span class="pill-label">2/8 watched</span>
+                    <h3>UI/UX Design</h3>
+                </article>
+                <article class="pill-card pill-pink">
+                    <span class="pill-label">3/8 watched</span>
+                    <h3>Branding</h3>
+                </article>
+                <article class="pill-card pill-blue">
+                    <span class="pill-label">6/12 watched</span>
+                    <h3>Front End</h3>
+                </article>
             </section>
 
             <section class="continue-watching">
-                <h2>Continue Watching</h2>
-                <div class="course-cards">
-                    <div class="card">
-                        <img src="frontend.jpg" alt="Front End">
-                        <p>Beginner's Guide to Becoming a Professional Front-End Developer</p>
-                        <span>Leonardo Samsul</span>
+                <div class="section-header">
+                    <h2>Continue Watching</h2>
+                    <div class="nav-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
                     </div>
-                    <div class="card">
-                        <img src="uiux.jpg" alt="UI/UX Design">
-                        <p>Optimizing User Experience with the Best UI/UX Design</p>
-                        <span>Bayu Salto</span>
-                    </div>
-                    <div class="card">
-                        <img src="branding.jpg" alt="Branding">
-                        <p>Reviving and Refreshing Company Image</p>
-                        <span>Padhang Satrio</span>
-                    </div>
+                </div>
+                <div class="watch-cards">
+                    <article class="watch-card">
+                        <div class="watch-thumb thumb-frontend"></div>
+                        <div class="watch-meta">
+                            <span class="watch-category">FRONT END</span>
+                            <h3>Beginner's Guide to Becoming a Professional Front-End Developer</h3>
+                            <div class="watch-footer">
+                                <div class="mentor-chip">
+                                    <span class="mentor-avatar">LS</span>
+                                    <span>Leonardo Samsul</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <span class="progress-fill" style="width: 45%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="watch-card">
+                        <div class="watch-thumb thumb-uiux"></div>
+                        <div class="watch-meta">
+                            <span class="watch-category">UI/UX DESIGN</span>
+                            <h3>Optimizing User Experience with the Best UI/UX Design</h3>
+                            <div class="watch-footer">
+                                <div class="mentor-chip">
+                                    <span class="mentor-avatar">BS</span>
+                                    <span>Bayu Salto</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <span class="progress-fill" style="width: 60%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="watch-card">
+                        <div class="watch-thumb thumb-branding"></div>
+                        <div class="watch-meta">
+                            <span class="watch-category">BRANDING</span>
+                            <h3>Reviving and Refreshing Company Image</h3>
+                            <div class="watch-footer">
+                                <div class="mentor-chip">
+                                    <span class="mentor-avatar">PS</span>
+                                    <span>Padhang Satrio</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <span class="progress-fill" style="width: 80%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </section>
 
-            <section class="your-lesson">
-                <h2>Your Lesson</h2>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Mentor</th>
-                            <th>Type</th>
-                            <th>Description</th>
-                            <th>Action</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Padhang Satrio</td>
-                            <td>UI/UX Design</td>
-                            <td>Understand Of UI/UX Design</td>
-                            <td><button>View</button></td>
-                        </tr>
-                    </tbody>
-                </table>
+            <section class="lesson-table">
+                <div class="section-header">
+                    <h2>Your Lesson</h2>
+                    <a class="link-button" href="#">See all</a>
+                </div>
+                <div class="table-card">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Mentor</th>
+                                <th>Type</th>
+                                <th>Description</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="mentor-cell">
+                                        <span class="mentor-avatar small">PS</span>
+                                        <div>
+                                            <p class="mentor-name">Padhang Satrio</p>
+                                            <p class="mentor-date">2/16/2004</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="lesson-badge">UI/UX DESIGN</span></td>
+                                <td>Understand Of UI/UX Design</td>
+                                <td><button class="icon-button small">→</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
         </main>
 
-        <!-- Right Sidebar -->
-        <aside class="right-sidebar">
-            <section class="statistics">
-                <h2>Statistic</h2>
-                <div class="progress-circle">32%</div>
-                <p>Good Morning Jason 🔥</p>
-                <div class="chart">
-                    <div class="bar" style="height: 20%;">1-10 Aug</div>
-                    <div class="bar" style="height: 40%;">11-20 Aug</div>
-                    <div class="bar" style="height: 60%;">21-30 Aug</div>
+        <aside class="sidebar-right">
+            <section class="stat-card">
+                <div class="stat-title">
+                    <h3>Statistic</h3>
+                    <button class="icon-button small">⋮</button>
+                </div>
+                <div class="stat-progress">
+                    <div class="progress-ring">
+                        <span class="progress-value">32%</span>
+                        <span class="avatar-ring">JR</span>
+                    </div>
+                </div>
+                <p class="greeting">Good Morning Jason 🔥</p>
+                <p class="greeting-subtitle">Continue your learning to achieve your target!</p>
+            </section>
+
+            <section class="chart-card">
+                <div class="chart-header">
+                    <h3>Weekly Activity</h3>
+                </div>
+                <div class="chart-bars">
+                    <div class="bar-item">
+                        <span class="bar-value">20</span>
+                        <div class="bar-fill" style="height: 40%"></div>
+                        <span class="bar-label">1-10 Aug</span>
+                    </div>
+                    <div class="bar-item">
+                        <span class="bar-value">45</span>
+                        <div class="bar-fill" style="height: 55%"></div>
+                        <span class="bar-label">11-20 Aug</span>
+                    </div>
+                    <div class="bar-item">
+                        <span class="bar-value">60</span>
+                        <div class="bar-fill" style="height: 80%"></div>
+                        <span class="bar-label">21-30 Aug</span>
+                    </div>
                 </div>
             </section>
 
-            <section class="mentors">
-                <h2>Your Mentor</h2>
-                <ul>
-                    <li>
-                        <img src="mentor1.jpg" alt="Mentor 1">
-                        <span>Padhang Satrio</span>
-                        <button>Follow</button>
-                    </li>
-                    <li>
-                        <img src="mentor2.jpg" alt="Mentor 2">
-                        <span>Zakir Horizontal</span>
-                        <button>Follow</button>
-                    </li>
-                    <li>
-                        <img src="mentor3.jpg" alt="Mentor 3">
-                        <span>Leonardo Samsul</span>
-                        <button>Follow</button>
-                    </li>
-                </ul>
+            <section class="mentor-card">
+                <div class="section-header">
+                    <h2>Your mentor</h2>
+                    <button class="icon-button small">＋</button>
+                </div>
+                <div class="mentor-list">
+                    <div class="mentor-item">
+                        <span class="mentor-avatar">PS</span>
+                        <div>
+                            <p class="mentor-name">Padhang Satrio</p>
+                            <p class="mentor-role">Mentor</p>
+                        </div>
+                        <button class="secondary-button">Follow</button>
+                    </div>
+                    <div class="mentor-item">
+                        <span class="mentor-avatar">ZH</span>
+                        <div>
+                            <p class="mentor-name">Zakir Horizontal</p>
+                            <p class="mentor-role">Mentor</p>
+                        </div>
+                        <button class="secondary-button">Follow</button>
+                    </div>
+                    <div class="mentor-item">
+                        <span class="mentor-avatar">LS</span>
+                        <div>
+                            <p class="mentor-name">Leonardo Samsul</p>
+                            <p class="mentor-role">Mentor</p>
+                        </div>
+                        <button class="secondary-button">Follow</button>
+                    </div>
+                </div>
+                <button class="link-button full-width">See All</button>
             </section>
         </aside>
     </div>
